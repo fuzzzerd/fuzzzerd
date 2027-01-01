@@ -26,12 +26,12 @@ svg.large .starlist { width: 920px; }</style>
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="822.2376714862653" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="822.2376714862653" y="0" width="50.14435346095021" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="872.3820249472154" y="0" width="26.233175347261326" height="8" fill="#41b883"/>
-                    <rect mask="url(#languages-bar)" x="898.6152002944768" y="0" width="11.694577265124407" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="910.3097775596012" y="0" width="5.479118655552001" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="915.7888962151532" y="0" width="4.211103784846851" height="8" fill="#ff5a03"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="822.3994154709223" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="822.3994154709223" y="0" width="50.061391571026626" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="872.4608070419489" y="0" width="26.189773575071754" height="8" fill="#41b883"/>
+                    <rect mask="url(#languages-bar)" x="898.6505806170206" y="0" width="11.675229040153722" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="910.3258096571744" y="0" width="5.470053666028621" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="915.7958633232031" y="0" width="4.204136676796943" height="8" fill="#ff5a03"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -43,7 +43,7 @@ svg.large .starlist { width: 920px; }</style>
                                 C#
                             </div>
                             <small>
-                                <div>89.37%</div>
+                                <div>89.39%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -54,7 +54,7 @@ svg.large .starlist { width: 920px; }</style>
                                 HTML
                             </div>
                             <small>
-                                <div>0.6%</div>
+                                <div>0.59%</div>
                             </small>
                         </div>
                     </section>
@@ -67,7 +67,7 @@ svg.large .starlist { width: 920px; }</style>
                                 TypeScript
                             </div>
                             <small>
-                                <div>5.45%</div>
+                                <div>5.44%</div>
                             </small>
                         </div>
                         <div class="field language details">
